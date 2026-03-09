@@ -164,7 +164,7 @@ ${text.trim()}`;
 
     return NextResponse.json(
       { error: error.message || 'An unexpected error occurred. Please try again.' },
-      { status: 500 }
+      { status: error.message.includes('AI Engine error') ? 503 : 500 }
     );
   }
 }

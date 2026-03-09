@@ -265,9 +265,17 @@ Teacher: Remember the first governor-general was Muhammad Ali Jinnah"
             {error && (
               <div className="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-xl p-4 flex items-start gap-3">
                 <span className="text-2xl">😕</span>
-                <div>
+                <div className="flex-1">
                   <p className="text-sm font-medium text-red-700 dark:text-red-400">Oops! Something went wrong</p>
                   <p className="text-sm text-red-600 dark:text-red-300 mt-1">{error}</p>
+                  {error.includes('demand') || error.includes('overloaded') ? (
+                    <button 
+                      onClick={handleGenerate}
+                      className="mt-3 text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
+                    >
+                      <span className="text-lg">🔄</span> Try generating again
+                    </button>
+                  ) : null}
                 </div>
               </div>
             )}
