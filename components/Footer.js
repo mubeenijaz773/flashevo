@@ -23,7 +23,7 @@ export default function Footer() {
             </p>
             <div className="mt-6 flex items-center gap-4">
               <a
-                href="https://wa.me/923274553742?text=Hi%20Flashevo%20Team!"
+                href="https://wa.me/923064729693?text=Hi%20Flashevo%20Team!"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 bg-green-600 hover:bg-green-500 rounded-full flex items-center justify-center transition-colors"
