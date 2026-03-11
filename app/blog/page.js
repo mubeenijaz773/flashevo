@@ -12,7 +12,7 @@ export const blogPosts = [
     slug: '10-best-study-techniques-pakistani-students-2025',
     title: '10 Best Study Techniques for Pakistani Students in 2025',
     excerpt:
-      'Discover the most effective study methods tailored for Pakistani students preparing for Matric, FSc, and university exams. From active recall to AI flashcards.',
+      'Learn the most effective study methods for Pakistani students. Best techniques for Matric, FSc, and university exams using AI flashcards and active recall.',
     date: 'February 28, 2025',
     category: 'Study Tips',
     readTime: '8 min read',
@@ -22,9 +22,9 @@ export const blogPosts = [
   },
   {
     slug: 'how-to-use-whatsapp-for-studying',
-    title: 'How to Use WhatsApp for Studying (And Turn Chats into Flashcards)',
+    title: 'How to Make Flashcards from WhatsApp Notes in 2025',
     excerpt:
-      'Your WhatsApp study group is a goldmine of knowledge. Learn how to organize your chats, extract key information, and convert them into smart flashcards with AI.',
+      'Turn your WhatsApp study group messages into flashcards. Learn how to extract key information and convert notes to flashcards free with AI.',
     date: 'February 22, 2025',
     category: 'WhatsApp Study',
     readTime: '6 min read',
@@ -34,9 +34,9 @@ export const blogPosts = [
   },
   {
     slug: 'complete-guide-active-recall-study-method',
-    title: 'Complete Guide to Active Recall: The #1 Study Method',
+    title: 'Active Recall Study Method — Complete Guide for Students',
     excerpt:
-      'Active recall is scientifically proven to be the most effective way to study. This complete guide explains how it works and how to use flashcards to implement it.',
+      'Active recall is the #1 study method for long-term memory. This guide explains how to use flashcards to implement active recall and get better grades.',
     date: 'February 15, 2025',
     category: 'Study Science',
     readTime: '10 min read',
@@ -46,9 +46,9 @@ export const blogPosts = [
   },
   {
     slug: 'how-to-prepare-matric-exams-with-ai-tools',
-    title: 'How to Prepare for Matric Exams with AI Tools',
+    title: 'How to Study for Matric Exams Using AI Flashcards',
     excerpt:
-      'A comprehensive guide for Pakistani Matric students on using AI tools like FlashGen AI to prepare smarter. Includes subject-specific tips for Biology, Chemistry, Math, and Urdu.',
+      'Complete study plan for Pakistani Matric students. Use AI flashcards for Biology, Chemistry, Math, and Urdu to rank high in your board exams.',
     date: 'February 8, 2025',
     category: 'Exam Prep',
     readTime: '12 min read',
@@ -58,9 +58,9 @@ export const blogPosts = [
   },
   {
     slug: 'best-free-study-apps-students-pakistan',
-    title: 'Best Free Study Apps for Students in Pakistan',
+    title: 'Best Free Study Tools for Matric Students in Pakistan',
     excerpt:
-      'A curated list of the best free study apps available to Pakistani students in 2025, including AI tools, past paper apps, video learning platforms, and more.',
+      'Curated list of free study apps for Pakistani students. Includes AI flashcard makers, past paper apps, and video platforms for Matric and FSc prep.',
     date: 'January 30, 2025',
     category: 'App Reviews',
     readTime: '7 min read',

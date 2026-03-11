@@ -2,9 +2,9 @@ export default function Features() {
   const features = [
     {
       icon: '💬',
-      title: 'Works with WhatsApp Chats',
+      title: 'Flashcard Generator from WhatsApp',
       description:
-        'Copy and paste your WhatsApp study group chats directly. Our AI understands conversation context and extracts key learning points automatically.',
+        'The first flashcard generator from WhatsApp. Copy and paste your study group chats directly. Our AI extracts key learning points from chat messages.',
       color: 'from-green-400 to-emerald-500',
       bg: 'bg-green-50 dark:bg-green-900/20',
       border: 'border-green-100 dark:border-green-800/30',
@@ -29,9 +29,9 @@ export default function Features() {
     },
     {
       icon: '🧠',
-      title: 'Smart AI Understanding',
+      title: 'AI Flashcards for Matric & FSc',
       description:
-        'Our AI reads your notes like a teacher — identifying key concepts, dates, formulas, and definitions automatically.',
+        'Built for the Pakistani curriculum. Our AI generator creates perfect flashcards for Matric board exams, FSc, MDCAT, and ECAT subjects.',
       color: 'from-orange-400 to-red-500',
       bg: 'bg-orange-50 dark:bg-orange-900/20',
       border: 'border-orange-100 dark:border-orange-800/30',

@@ -641,7 +641,7 @@ export default function BlogPostPage({ params }) {
   const otherPosts = blogPosts.filter((p) => p.slug !== params.slug).slice(0, 3);
 
   const whatsappShareMsg = encodeURIComponent(
-    `📚 Great article: ${post.title}\n\nRead it here: https://flashevo.com/blog/${params.slug}\n\nGenerate flashcards free at FlashGen AI 🚀`
+    `📚 Great article: ${post.title}\n\nRead it here: https://flashevo.com/blog/${params.slug}\n\nTry Flashevo's free AI flashcard generator 🚀`
   );
 
   const jsonLd = {
@@ -729,7 +729,7 @@ export default function BlogPostPage({ params }) {
               href="/generator"
               className="flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold rounded-xl transition-colors"
             >
-              ⚡ Generate Flashcards from This Article
+              Try Flashevo&apos;s free AI flashcard generator →
             </Link>
           </div>
         </div>

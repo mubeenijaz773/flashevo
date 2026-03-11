@@ -5,11 +5,11 @@ import Footer from '@/components/Footer';
 
 export const metadata = {
   title: {
-    default: 'Flashevo — Turn Notes & WhatsApp Chats into Flashcards Instantly',
+    default: 'AI Flashcard Generator — Turn Notes into Flashcards | Flashevo',
     template: '%s | Flashevo',
   },
   description:
-    'Free AI flashcard generator. Paste your WhatsApp chat, lecture notes, or any text and get smart study flashcards in seconds. Perfect for students.',
+    'Free AI flashcard generator for students. Paste WhatsApp chats or notes and get smart study flashcards instantly. Perfect for Matric, FSc, and MDCAT prep.',
   keywords: [
     'AI flashcard generator',
     'flashcard maker from notes',
@@ -17,8 +17,9 @@ export const metadata = {
     'study flashcards',
     'make flashcards from text',
     'free flashcard generator',
-    'AI study tool',
-    'flashcard maker for students',
+    'AI study tool Pakistan',
+    'flashcard maker for matric students',
+    'AI flashcards for FSc students',
   ],
   authors: [{ name: 'Flashevo Team' }],
   creator: 'Flashevo',

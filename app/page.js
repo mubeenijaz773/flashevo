@@ -7,9 +7,9 @@ import FAQ from '@/components/FAQ';
 import AdSenseBanner from '@/components/AdSenseBanner';
 
 export const metadata = {
-  title: 'Flashevo — Turn Notes & WhatsApp Chats into Flashcards Instantly',
+  title: 'AI Flashcard Generator — Turn Notes & WhatsApp Chats into Flashcards | Flashevo',
   description:
-    'Free AI flashcard generator. Paste your WhatsApp chat, lecture notes, or any text and get smart study flashcards in seconds. Perfect for students.',
+    'Free AI flashcard generator for students. Paste WhatsApp chats, lecture notes, or any text and get smart study flashcards instantly. No signup required.',
   alternates: { canonical: '/' },
 };
 
@@ -135,10 +135,10 @@ export default function HomePage() {
       <section className="py-16 bg-white dark:bg-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 dark:text-white mb-4">
-            Works for Every Subject
+            AI Flashcards for Matric & FSc Students
           </h2>
           <p className="text-gray-600 dark:text-gray-400 mb-10 max-w-xl mx-auto">
-            From Matric to university level — Flashevo adapts to any subject and difficulty.
+            The #1 study tool for students in Pakistan. Flashevo is optimized for Punjab, Sindh, Federal, and KPK board exam preparation.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             {subjects.map((subj, i) => (
