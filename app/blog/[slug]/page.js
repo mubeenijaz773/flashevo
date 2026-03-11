@@ -420,7 +420,7 @@ The optimal free study stack for a Pakistani student:
 4. **Past Papers App** → Practice under exam conditions
 5. **YouTube** → Supplement with visual explanations
 
-Total cost: PKR 0. Start with FlashGen AI today at [flashgenai.com](/generator).
+Total cost: PKR 0. Start with FlashGen AI today at [flashevo.com](/generator).
     `,
   },
   'spaced-repetition-double-memory-retention': {
@@ -641,7 +641,7 @@ export default function BlogPostPage({ params }) {
   const otherPosts = blogPosts.filter((p) => p.slug !== params.slug).slice(0, 3);
 
   const whatsappShareMsg = encodeURIComponent(
-    `📚 Great article: ${post.title}\n\nRead it here: https://flashgenai.com/blog/${params.slug}\n\nGenerate flashcards free at FlashGen AI 🚀`
+    `📚 Great article: ${post.title}\n\nRead it here: https://flashevo.com/blog/${params.slug}\n\nGenerate flashcards free at FlashGen AI 🚀`
   );
 
   const jsonLd = {
