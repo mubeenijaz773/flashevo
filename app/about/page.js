@@ -1,5 +1,23 @@
 import Link from 'next/link';
 import AdSenseBanner from '@/components/AdSenseBanner';
+import { 
+  LuDna, 
+  LuFlaskConical, 
+  LuRuler, 
+  LuScroll, 
+  LuGlobe, 
+  LuPenLine, 
+  LuMonitor, 
+  LuStethoscope, 
+  LuSettings, 
+  LuChartBar, 
+  LuPalette,
+  LuCpu,
+  LuZap,
+  LuLock,
+  LuMail,
+  LuHand
+} from 'react-icons/lu';
 
 export const metadata = {
   title: 'About Flashevo — Free AI Study Tool for Students',
@@ -9,9 +27,18 @@ export const metadata = {
 };
 
 const subjects = [
-  '🧬 Biology', '⚗️ Chemistry', '📐 Mathematics', '📐 Physics',
-  '📜 History', '🌍 Geography', '📝 English', '💻 Computer Science',
-  '🏥 Medicine', '⚙️ Engineering', '📊 Economics', '🎨 Art',
+  { icon: <LuDna className="w-3.5 h-3.5" />, name: 'Biology' },
+  { icon: <LuFlaskConical className="w-3.5 h-3.5" />, name: 'Chemistry' },
+  { icon: <LuRuler className="w-3.5 h-3.5" />, name: 'Mathematics' },
+  { icon: <LuRuler className="w-3.5 h-3.5" />, name: 'Physics' },
+  { icon: <LuScroll className="w-3.5 h-3.5" />, name: 'History' },
+  { icon: <LuGlobe className="w-3.5 h-3.5" />, name: 'Geography' },
+  { icon: <LuPenLine className="w-3.5 h-3.5" />, name: 'English' },
+  { icon: <LuMonitor className="w-3.5 h-3.5" />, name: 'Computer Science' },
+  { icon: <LuStethoscope className="w-3.5 h-3.5" />, name: 'Medicine' },
+  { icon: <LuSettings className="w-3.5 h-3.5" />, name: 'Engineering' },
+  { icon: <LuChartBar className="w-3.5 h-3.5" />, name: 'Economics' },
+  { icon: <LuPalette className="w-3.5 h-3.5" />, name: 'Art' },
 ];
 
 export default function AboutPage() {
@@ -50,8 +77,8 @@ export default function AboutPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12">
-          <span className="inline-block px-4 py-1.5 bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 rounded-full text-sm font-semibold mb-4">
-            👋 Our Story
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 rounded-full text-sm font-semibold mb-4">
+            <LuHand className="w-4 h-4" /> Our Story
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white mb-4">
             About Flashevo
@@ -101,9 +128,10 @@ export default function AboutPage() {
               {subjects.map((subj, i) => (
                 <span
                   key={i}
-                  className="px-4 py-2 bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 rounded-xl text-sm font-medium border border-gray-200 dark:border-slate-700"
+                  className="px-4 py-2 bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300 rounded-xl text-sm font-medium border border-gray-200 dark:border-slate-700 flex items-center gap-2"
                 >
-                  {subj}
+                  <span className="text-blue-500">{subj.icon}</span>
+                  {subj.name}
                 </span>
               ))}
             </div>
@@ -113,13 +141,13 @@ export default function AboutPage() {
             <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">Our Technology</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
-                { icon: '🤖', title: 'Neural Engine AI', desc: 'Powered by a state-of-the-art Neural Engine for fast, accurate flashcard generation.' },
-                { icon: '⚡', title: 'Next.js 14', desc: 'Built with the latest version of Next.js for lightning-fast performance and great SEO.' },
-                { icon: '🔒', title: 'Privacy First', desc: 'Your text is never stored on our servers. We only use it to generate flashcards and then discard it.' },
-                { icon: '🌍', title: 'Multi-language', desc: 'Supports 100+ languages including Urdu, Arabic, Hindi, and all major world languages.' },
+                { icon: <LuCpu className="w-6 h-6" />, title: 'Neural Engine AI', desc: 'Powered by a state-of-the-art Neural Engine for fast, accurate flashcard generation.' },
+                { icon: <LuZap className="w-6 h-6" />, title: 'Next.js 14', desc: 'Built with the latest version of Next.js for lightning-fast performance and great SEO.' },
+                { icon: <LuLock className="w-6 h-6" />, title: 'Privacy First', desc: 'Your text is never stored on our servers. We only use it to generate flashcards and then discard it.' },
+                { icon: <LuGlobe className="w-6 h-6" />, title: 'Multi-language', desc: 'Supports 100+ languages including Urdu, Arabic, Hindi, and all major world languages.' },
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-3 p-4 bg-gray-50 dark:bg-slate-800 rounded-xl border border-gray-100 dark:border-slate-700">
-                  <span className="text-2xl">{item.icon}</span>
+                  <span className="text-blue-500">{item.icon}</span>
                   <div>
                     <div className="font-semibold text-gray-900 dark:text-white text-sm">{item.title}</div>
                     <div className="text-gray-500 dark:text-gray-400 text-xs mt-1 leading-relaxed">{item.desc}</div>
@@ -135,8 +163,8 @@ export default function AboutPage() {
               We love hearing from our users! Whether you have feedback, a bug report, or just want to share 
               your success story, reach out:
             </p>
-            <p className="mt-3 text-gray-600 dark:text-gray-400">
-              📧 Email:{' '}
+            <p className="mt-3 text-gray-600 dark:text-gray-400 flex items-center gap-2">
+              <LuMail className="w-4 h-4 text-blue-500" /> Email:{' '}
               <a href="mailto:hello@flashevo.com" className="text-blue-600 dark:text-blue-400 hover:underline font-medium">
                 hello@flashevo.com
               </a>
@@ -152,7 +180,7 @@ export default function AboutPage() {
             href="/generator"
             className="inline-flex items-center gap-2 px-8 py-3 bg-white text-blue-700 font-bold rounded-xl shadow-lg hover:bg-gray-50 transition-colors"
           >
-            ⚡ Try Flashevo Free
+            <LuZap className="w-5 h-5" /> Try Flashevo Free
           </Link>
         </div>
       </div>

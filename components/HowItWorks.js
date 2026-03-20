@@ -1,10 +1,18 @@
 import Link from 'next/link';
+import { 
+  LuClipboardList, 
+  LuSettings, 
+  LuZap, 
+  LuBookOpen, 
+  LuRocket, 
+  LuArrowRight 
+} from 'react-icons/lu';
 
 export default function HowItWorks() {
   const steps = [
     {
       step: '01',
-      icon: '📋',
+      icon: <LuClipboardList className="w-8 h-8" />,
       title: 'Paste Your Text',
       description:
         'Copy any text — WhatsApp chat, lecture notes, textbook paragraph, or class handout — and paste it into the generator.',
@@ -13,7 +21,7 @@ export default function HowItWorks() {
     },
     {
       step: '02',
-      icon: '⚙️',
+      icon: <LuSettings className="w-8 h-8" />,
       title: 'Choose Your Settings',
       description:
         'Select how many flashcards you want (5–20), the difficulty level (Easy/Medium/Hard), and the subject area.',
@@ -22,7 +30,7 @@ export default function HowItWorks() {
     },
     {
       step: '03',
-      icon: '⚡',
+      icon: <LuZap className="w-8 h-8" />,
       title: 'Click Generate',
       description:
         'Our AI (powered by Neural Engine AI) reads your text, identifies key concepts, and creates perfectly structured Q&A flashcards.',
@@ -31,7 +39,7 @@ export default function HowItWorks() {
     },
     {
       step: '04',
-      icon: '📚',
+      icon: <LuBookOpen className="w-8 h-8" />,
       title: 'Study Your Flashcards',
       description:
         'Click any card to flip it and reveal the answer. Save your favorites, share on WhatsApp, or download as PDF.',
@@ -41,11 +49,11 @@ export default function HowItWorks() {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-br from-gray-50 to-blue-50/30 dark:from-slate-800 dark:to-slate-900">
+    <section id="how-it-works" className="py-20 bg-gradient-to-br from-gray-50 to-blue-50/30 dark:from-slate-800 dark:to-slate-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <span className="inline-block px-4 py-1.5 bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 rounded-full text-sm font-semibold mb-4">
-            🚀 Super Simple Process
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 rounded-full text-sm font-semibold mb-4">
+            <LuRocket className="w-4 h-4" /> Super Simple Process
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white mb-4">
             How It Works in{' '}
@@ -67,7 +75,7 @@ export default function HowItWorks() {
               <div key={index} className="flex flex-col items-center text-center group">
                 <div className="relative mb-6">
                   <div
-                    className={`w-16 h-16 ${step.color} rounded-2xl flex items-center justify-center text-3xl shadow-lg mb-2 group-hover:scale-110 transition-transform duration-300`}
+                    className={`w-16 h-16 ${step.color} rounded-2xl flex items-center justify-center text-white shadow-lg mb-2 group-hover:scale-110 transition-transform duration-300`}
                   >
                     {step.icon}
                   </div>
@@ -88,11 +96,9 @@ export default function HowItWorks() {
             href="/generator"
             className="inline-flex items-center gap-3 px-10 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-lg rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
           >
-            <span>⚡</span>
+            <LuZap className="w-6 h-6" />
             Start Generating Now — It's Free
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
-            </svg>
+            <LuArrowRight className="w-5 h-5" />
           </Link>
         </div>
       </div>

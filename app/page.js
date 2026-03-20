@@ -1,10 +1,21 @@
-import Link from 'next/link';
 import Hero from '@/components/Hero';
+import Link from 'next/link';
 import Features from '@/components/Features';
 import HowItWorks from '@/components/HowItWorks';
 import Testimonials from '@/components/Testimonials';
 import FAQ from '@/components/FAQ';
 import AdSenseBanner from '@/components/AdSenseBanner';
+import { 
+  LuDna, 
+  LuScroll, 
+  LuPenLine, 
+  LuFlaskConical, 
+  LuRuler, 
+  LuTelescope, 
+  LuGlobe, 
+  LuMonitor,
+  LuZap
+} from 'react-icons/lu';
 
 export const metadata = {
   title: 'AI Flashcard Generator — Turn Notes & WhatsApp Chats into Flashcards | Flashevo',
@@ -13,68 +24,20 @@ export const metadata = {
   alternates: { canonical: '/' },
 };
 
-// JSON-LD Structured Data
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebSite',
-      '@id': 'https://flashevo.com/#website',
-      url: 'https://flashevo.com',
-      name: 'Flashevo',
-      description: 'Turn Notes & WhatsApp Chats into Flashcards Instantly',
-      publisher: { '@id': 'https://flashevo.com/#organization' },
-    },
-    {
-      '@type': 'Organization',
-      '@id': 'https://flashevo.com/#organization',
-      name: 'Flashevo',
-      url: 'https://flashevo.com',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://flashevo.com/favicon.ico',
-      },
-      sameAs: [
-        'https://twitter.com/flashevo',
-      ],
-    },
-    {
-      '@type': 'WebApplication',
-      '@id': 'https://flashevo.com/#webapp',
-      name: 'Flashevo',
-      url: 'https://flashevo.com',
-      applicationCategory: 'EducationalApplication',
-      operatingSystem: 'Web',
-      offers: {
-        '@type': 'Offer',
-        price: '0',
-        priceCurrency: 'USD',
-      },
-      description:
-        'Free AI-powered flashcard generator that converts WhatsApp chats, lecture notes, and study material into interactive flashcards.',
-    },
-    {
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'Is Flashevo free?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, Flashevo is 100% free with no signup required.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does it work with WhatsApp chats?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes! You can paste WhatsApp chat messages directly and get instant flashcards.',
-          },
-        },
-      ],
-    },
-  ],
+  '@type': 'WebApplication',
+  name: 'Flashevo',
+  alternateName: 'FlashGen AI',
+  url: 'https://flashevo.com',
+  description: 'AI-powered flashcard generator that converts WhatsApp chats and notes into study tools.',
+  applicationCategory: 'EducationalApplication',
+  operatingSystem: 'Any',
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+  },
 };
 
 const stats = [
@@ -85,14 +48,14 @@ const stats = [
 ];
 
 const subjects = [
-  { icon: '🧬', name: 'Biology', color: 'bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300' },
-  { icon: '📜', name: 'History', color: 'bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300' },
-  { icon: '📝', name: 'English', color: 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300' },
-  { icon: '⚗️', name: 'Chemistry', color: 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300' },
-  { icon: '📐', name: 'Mathematics', color: 'bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300' },
-  { icon: '🔭', name: 'Physics', color: 'bg-indigo-100 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300' },
-  { icon: '🌍', name: 'Geography', color: 'bg-teal-100 dark:bg-teal-900/30 text-teal-700 dark:text-teal-300' },
-  { icon: '💻', name: 'Computer', color: 'bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300' },
+  { icon: <LuDna className="w-5 h-5" />, name: 'Biology', color: 'bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-300' },
+  { icon: <LuScroll className="w-5 h-5" />, name: 'History', color: 'bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300' },
+  { icon: <LuPenLine className="w-5 h-5" />, name: 'English', color: 'bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300' },
+  { icon: <LuFlaskConical className="w-5 h-5" />, name: 'Chemistry', color: 'bg-purple-100 dark:bg-purple-900/30 text-purple-700 dark:text-purple-300' },
+  { icon: <LuRuler className="w-5 h-5" />, name: 'Mathematics', color: 'bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-300' },
+  { icon: <LuTelescope className="w-5 h-5" />, name: 'Physics', color: 'bg-indigo-100 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-300' },
+  { icon: <LuGlobe className="w-5 h-5" />, name: 'Geography', color: 'bg-teal-100 dark:bg-teal-900/30 text-teal-700 dark:text-teal-300' },
+  { icon: <LuMonitor className="w-5 h-5" />, name: 'Computer', color: 'bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-300' },
 ];
 
 export default function HomePage() {
@@ -147,7 +110,7 @@ export default function HomePage() {
                 href={`/generator?subject=${subj.name.toLowerCase()}`}
                 className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-medium text-sm ${subj.color} hover:scale-105 transition-transform duration-200 border border-transparent hover:border-current`}
               >
-                <span className="text-xl">{subj.icon}</span>
+                {subj.icon}
                 {subj.name}
               </Link>
             ))}
@@ -173,7 +136,7 @@ export default function HomePage() {
           <div className="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full translate-x-1/2 translate-y-1/2" />
         </div>
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-white mb-6 leading-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-6 leading-tight">
             Ready to Study Smarter?
           </h2>
           <p className="text-xl text-blue-100 mb-10 max-w-2xl mx-auto">
@@ -183,9 +146,9 @@ export default function HomePage() {
           <Link
             href="/generator"
             id="final-cta-button"
-            className="inline-flex items-center gap-3 px-12 py-5 bg-white hover:bg-gray-50 text-blue-700 font-bold text-xl rounded-2xl shadow-2xl hover:shadow-white/20 transition-all duration-300 hover:-translate-y-1 group"
+            className="inline-flex items-center gap-3 px-10 py-4 bg-white hover:bg-gray-50 text-blue-700 font-bold text-lg rounded-2xl shadow-xl transition-all duration-300 hover:-translate-y-1 group"
           >
-            <span className="text-2xl group-hover:scale-125 transition-transform">⚡</span>
+            <LuZap className="w-6 h-6 group-hover:scale-125 transition-transform" />
             Start Generating Flashcards Now
           </Link>
           <p className="text-blue-200 text-sm mt-6">No signup • 100% free • Works instantly</p>

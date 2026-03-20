@@ -2,6 +2,17 @@
 
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
+import { 
+  LuZap, 
+  LuArrowRight, 
+  LuCircleHelp, 
+  LuCheck, 
+  LuBookOpen, 
+  LuRotateCcw, 
+  LuStar, 
+  LuSparkles,
+  LuCpu
+} from 'react-icons/lu';
 
 export default function Hero() {
   const [inputText, setInputText] = useState('');
@@ -61,8 +72,8 @@ export default function Hero() {
           <div className="flex-1 text-center lg:text-left">
             {/* Badge */}
             <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 rounded-full text-sm font-medium mb-6 border border-blue-200 dark:border-blue-800/50">
-              <span className="w-1.5 h-1.5 bg-blue-500 rounded-full animate-pulse" />
-              Powered by Neural Engine AI • Free Forever
+              <LuCpu className="w-4 h-4 text-blue-500" />
+              Powered by AI • Free Forever
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 dark:text-white leading-tight mb-6">
@@ -117,19 +128,15 @@ export default function Hero() {
                 id="hero-cta-primary"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-lg rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group"
               >
-                <span className="text-2xl group-hover:scale-125 transition-transform">⚡</span>
+                <LuZap className="w-5 h-5 group-hover:scale-125 transition-transform" />
                 Try It Free Now
-                <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
-                </svg>
+                <LuArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
                 href="/how-it-works"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white dark:bg-slate-800 hover:bg-gray-50 dark:hover:bg-slate-700 text-gray-700 dark:text-gray-200 font-semibold text-lg rounded-2xl border border-gray-200 dark:border-slate-700 shadow-md transition-all duration-200"
               >
-                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
+                <LuCircleHelp className="w-5 h-5" />
                 See How It Works
               </Link>
             </div>
@@ -137,27 +144,19 @@ export default function Hero() {
             {/* Trust indicators */}
             <div className="mt-8 flex flex-wrap items-center gap-4 justify-center lg:justify-start text-sm text-gray-500 dark:text-gray-400">
               <span className="flex items-center gap-1.5">
-                <svg className="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                </svg>
+                <LuCheck className="w-4 h-4 text-green-500" />
                 No signup required
               </span>
               <span className="flex items-center gap-1.5">
-                <svg className="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                </svg>
+                <LuCheck className="w-4 h-4 text-green-500" />
                 100% Free
               </span>
               <span className="flex items-center gap-1.5">
-                <svg className="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                </svg>
+                <LuCheck className="w-4 h-4 text-green-500" />
                 Works with Urdu text
               </span>
               <span className="flex items-center gap-1.5">
-                <svg className="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                </svg>
+                <LuCheck className="w-4 h-4 text-green-500" />
                 WhatsApp friendly
               </span>
             </div>
@@ -173,8 +172,8 @@ export default function Hero() {
               {/* Main card */}
               <div className="relative bg-white dark:bg-slate-800 rounded-3xl shadow-2xl p-8 border border-gray-100 dark:border-slate-700">
                 <div className="flex items-center justify-between mb-6">
-                  <span className="text-sm font-semibold text-blue-600 bg-blue-50 dark:bg-blue-900/40 px-3 py-1 rounded-full">
-                    📚 Biology — Card 3 of 10
+                  <span className="text-sm font-semibold text-blue-600 bg-blue-50 dark:bg-blue-900/40 px-3 py-1 rounded-full flex items-center gap-2">
+                    <LuBookOpen className="w-3.5 h-3.5" /> Biology — Card 3 of 10
                   </span>
                   <span className="text-xs text-gray-400">Click to flip</span>
                 </div>
@@ -187,21 +186,23 @@ export default function Hero() {
 
                 <div className="flex items-center justify-between text-sm">
                   <div className="flex items-center gap-2 text-gray-500 dark:text-gray-400">
-                    <span>🔄</span>
+                    <LuRotateCcw className="w-3.5 h-3.5" />
                     <span>Click card to see answer</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <button className="text-yellow-500 hover:text-yellow-400 transition-colors">⭐ Save</button>
+                    <button className="text-yellow-500 hover:text-yellow-400 transition-colors flex items-center gap-1">
+                      <LuStar className="w-3.5 h-3.5" /> Save
+                    </button>
                   </div>
                 </div>
               </div>
 
               {/* Floating badges */}
-              <div className="absolute -top-4 -right-4 bg-green-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg animate-bounce">
-                ✨ AI Generated
+              <div className="absolute -top-4 -right-4 bg-green-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg animate-bounce flex items-center gap-1.5">
+                <LuSparkles className="w-3 h-3" /> AI Generated
               </div>
-              <div className="absolute -bottom-4 -left-4 bg-white dark:bg-slate-800 border border-gray-100 dark:border-slate-700 text-gray-700 dark:text-gray-300 text-xs font-medium px-3 py-1.5 rounded-full shadow-lg">
-                ⚡ Generated in 3 seconds
+              <div className="absolute -bottom-4 -left-4 bg-white dark:bg-slate-800 border border-gray-100 dark:border-slate-700 text-gray-700 dark:text-gray-300 text-xs font-medium px-3 py-1.5 rounded-full shadow-lg flex items-center gap-1.5">
+                <LuZap className="w-3 h-3 text-blue-500" /> Generated in 3 seconds
               </div>
             </div>
           </div>

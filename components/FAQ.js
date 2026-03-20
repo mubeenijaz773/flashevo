@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { LuCircleHelp, LuChevronDown } from 'react-icons/lu';
 
 const faqs = [
   {
@@ -53,8 +54,8 @@ export default function FAQ({ limit }) {
     <section className="py-20 bg-white dark:bg-slate-900">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
-          <span className="inline-block px-4 py-1.5 bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 rounded-full text-sm font-semibold mb-4">
-            ❓ Got Questions?
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 rounded-full text-sm font-semibold mb-4">
+            <LuCircleHelp className="w-4 h-4" /> Got Questions?
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white mb-4">
             Frequently Asked{' '}
@@ -90,9 +91,7 @@ export default function FAQ({ limit }) {
                       : 'bg-gray-200 dark:bg-slate-600 text-gray-600 dark:text-gray-400'
                   }`}
                 >
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                  </svg>
+                  <LuChevronDown className="w-4 h-4" />
                 </div>
               </button>
               {openIndex === index && (

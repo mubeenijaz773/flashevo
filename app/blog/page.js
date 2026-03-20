@@ -1,4 +1,16 @@
 import Link from 'next/link';
+import { 
+  LuBookOpen, 
+  LuBrain, 
+  LuGraduationCap, 
+  LuSmartphone, 
+  LuMicroscope, 
+  LuPencil, 
+  LuCalendar, 
+  LuZap,
+  LuArrowRight
+} from 'react-icons/lu';
+import { FaWhatsapp } from 'react-icons/fa';
 
 export const metadata = {
   title: 'Study Tips & Flashcard Guides — Flashevo Blog',
@@ -16,7 +28,7 @@ export const blogPosts = [
     date: 'February 28, 2025',
     category: 'Study Tips',
     readTime: '8 min read',
-    emoji: '📚',
+    icon: <LuBookOpen />,
     color: 'bg-blue-50 dark:bg-blue-900/20 border-blue-100 dark:border-blue-800/30',
     tagColor: 'bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300',
   },
@@ -28,7 +40,7 @@ export const blogPosts = [
     date: 'February 22, 2025',
     category: 'WhatsApp Study',
     readTime: '6 min read',
-    emoji: '💬',
+    icon: <FaWhatsapp />,
     color: 'bg-green-50 dark:bg-green-900/20 border-green-100 dark:border-green-800/30',
     tagColor: 'bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-300',
   },
@@ -40,7 +52,7 @@ export const blogPosts = [
     date: 'February 15, 2025',
     category: 'Study Science',
     readTime: '10 min read',
-    emoji: '🧠',
+    icon: <LuBrain />,
     color: 'bg-purple-50 dark:bg-purple-900/20 border-purple-100 dark:border-purple-800/30',
     tagColor: 'bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300',
   },
@@ -52,7 +64,7 @@ export const blogPosts = [
     date: 'February 8, 2025',
     category: 'Exam Prep',
     readTime: '12 min read',
-    emoji: '🎓',
+    icon: <LuGraduationCap />,
     color: 'bg-orange-50 dark:bg-orange-900/20 border-orange-100 dark:border-orange-800/30',
     tagColor: 'bg-orange-100 dark:bg-orange-900/40 text-orange-700 dark:text-orange-300',
   },
@@ -64,7 +76,7 @@ export const blogPosts = [
     date: 'January 30, 2025',
     category: 'App Reviews',
     readTime: '7 min read',
-    emoji: '📱',
+    icon: <LuSmartphone />,
     color: 'bg-teal-50 dark:bg-teal-900/20 border-teal-100 dark:border-teal-800/30',
     tagColor: 'bg-teal-100 dark:bg-teal-900/40 text-teal-700 dark:text-teal-300',
   },
@@ -76,7 +88,7 @@ export const blogPosts = [
     date: 'January 22, 2025',
     category: 'Study Science',
     readTime: '9 min read',
-    emoji: '🔬',
+    icon: <LuMicroscope />,
     color: 'bg-indigo-50 dark:bg-indigo-900/20 border-indigo-100 dark:border-indigo-800/30',
     tagColor: 'bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300',
   },
@@ -110,8 +122,8 @@ export default function BlogPage() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-14">
-          <span className="inline-block px-4 py-1.5 bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 rounded-full text-sm font-semibold mb-4">
-            ✍️ Study Smart
+          <span className="inline-block px-4 py-1.5 bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 rounded-full text-sm font-semibold mb-4 flex items-center gap-2 w-fit mx-auto">
+            <LuPencil className="w-4 h-4" /> Study Smart
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white mb-4">
             Study Tips & Flashcard Guides
@@ -130,7 +142,7 @@ export default function BlogPage() {
               href={`/blog/${post.slug}`}
               className={`block group rounded-2xl border p-6 ${post.color} hover:shadow-lg transition-all duration-300 hover:-translate-y-1`}
             >
-              <div className="text-4xl mb-4">{post.emoji}</div>
+              <div className="text-4xl mb-4 text-gray-700 dark:text-white">{post.icon}</div>
               <div className="flex items-center gap-2 mb-3">
                 <span className={`text-xs font-semibold px-2.5 py-1 rounded-full ${post.tagColor}`}>
                   {post.category}
@@ -144,9 +156,11 @@ export default function BlogPage() {
                 {post.excerpt}
               </p>
               <div className="flex items-center justify-between">
-                <span className="text-xs text-gray-400 dark:text-gray-500">📅 {post.date}</span>
-                <span className="text-blue-600 dark:text-blue-400 text-sm font-medium group-hover:underline">
-                  Read more →
+                <span className="text-xs text-gray-400 dark:text-gray-500 flex items-center gap-1">
+                  <LuCalendar className="w-3 h-3" /> {post.date}
+                </span>
+                <span className="text-blue-600 dark:text-blue-400 text-sm font-medium group-hover:underline flex items-center gap-1">
+                  Read more <LuArrowRight className="w-3 h-3" />
                 </span>
               </div>
             </Link>
@@ -161,7 +175,7 @@ export default function BlogPage() {
             href="/generator"
             className="inline-flex items-center gap-2 px-8 py-3 bg-white text-blue-700 font-bold rounded-xl shadow-lg hover:bg-gray-50 transition-colors"
           >
-            ⚡ Try the Flashcard Generator
+            <LuZap className="w-5 h-5" /> Try the Flashcard Generator
           </Link>
         </div>
       </div>

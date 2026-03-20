@@ -1,4 +1,13 @@
 import Image from 'next/image';
+import { 
+  LuStar, 
+  LuBookOpen, 
+  LuFlaskConical, 
+  LuBook, 
+  LuPercent, 
+  LuStethoscope, 
+  LuSettings 
+} from 'react-icons/lu';
 
 export default function Testimonials() {
   const testimonials = [
@@ -9,7 +18,8 @@ export default function Testimonials() {
       quote:
         'I copied my WhatsApp biology group chat into Flashevo and got 15 perfect flashcards in literally 5 seconds! I used them for my matric board exam and scored a 90%. This tool is a lifesaver!',
       stars: 5,
-      subject: '📚 Biology',
+      subject: 'Biology',
+      icon: <LuBookOpen className="w-3.5 h-3.5" />,
     },
     {
       name: 'Ahmed Raza',
@@ -18,7 +28,8 @@ export default function Testimonials() {
       quote:
         'Our teacher sends notes on WhatsApp every day. I paste them into Flashevo and get ready-made study cards. It even works with Urdu text! My chemistry grades have improved so much this semester.',
       stars: 5,
-      subject: '⚗️ Chemistry',
+      subject: 'Chemistry',
+      icon: <LuFlaskConical className="w-3.5 h-3.5" />,
     },
     {
       name: 'Zara Malik',
@@ -27,7 +38,8 @@ export default function Testimonials() {
       quote:
         'I tried every flashcard app but they all required manual input. Flashevo is the only one that actually reads my notes and creates questions automatically. Saved me 3+ hours of study prep every week!',
       stars: 5,
-      subject: '📖 History',
+      subject: 'History',
+      icon: <LuBook className="w-3.5 h-3.5" />,
     },
     {
       name: 'Bilal Sheikh',
@@ -36,7 +48,8 @@ export default function Testimonials() {
       quote:
         'The PDF download feature is amazing. I print my flashcards and paste them on my wall. Flashevo understands difficult math concepts and breaks them down into simple questions. Highly recommended!',
       stars: 5,
-      subject: '📐 Mathematics',
+      subject: 'Mathematics',
+      icon: <LuPercent className="w-3.5 h-3.5" />,
     },
     {
       name: 'Sana Tariq',
@@ -45,7 +58,8 @@ export default function Testimonials() {
       quote:
         'As a medical student I have huge amounts of text to memorize. Flashevo helps me create flashcards from my lecture slides. The Hard difficulty mode is perfect for challenging myself before exams.',
       stars: 5,
-      subject: '🏥 Medicine',
+      subject: 'Medicine',
+      icon: <LuStethoscope className="w-3.5 h-3.5" />,
     },
     {
       name: 'Omar Hussain',
@@ -54,7 +68,8 @@ export default function Testimonials() {
       quote:
         'I use it to study for my engineering exams. The AI actually creates conceptual questions, not just factual ones. This is so useful for understanding formulas and concepts deeply. My GPA went from 2.9 to 3.6!',
       stars: 5,
-      subject: '⚙️ Engineering',
+      subject: 'Engineering',
+      icon: <LuSettings className="w-3.5 h-3.5" />,
     },
   ];
 
@@ -62,8 +77,8 @@ export default function Testimonials() {
     <section className="py-20 bg-gradient-to-br from-blue-50/50 to-indigo-50/30 dark:from-slate-900 dark:to-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
-          <span className="inline-block px-4 py-1.5 bg-yellow-100 dark:bg-yellow-900/40 text-yellow-700 dark:text-yellow-300 rounded-full text-sm font-semibold mb-4">
-            ⭐ Student Success Stories
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-yellow-100 dark:bg-yellow-900/40 text-yellow-700 dark:text-yellow-300 rounded-full text-sm font-semibold mb-4">
+            <LuStar className="w-4 h-4 fill-current" /> Student Success Stories
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white mb-4">
             Loved by{' '}
@@ -86,11 +101,11 @@ export default function Testimonials() {
               {/* Stars */}
               <div className="flex items-center gap-1 mb-4">
                 {[...Array(t.stars)].map((_, i) => (
-                  <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                  </svg>
+                  <LuStar key={i} className="w-4 h-4 text-yellow-500 fill-current" />
                 ))}
-                <span className="ml-2 text-xs font-medium text-gray-500 dark:text-gray-400">{t.subject}</span>
+                <span className="ml-2 text-xs font-bold text-gray-500 dark:text-gray-400 flex items-center gap-1">
+                  {t.icon} {t.subject}
+                </span>
               </div>
 
               {/* Quote */}

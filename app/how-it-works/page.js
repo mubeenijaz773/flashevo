@@ -1,6 +1,18 @@
 import Link from 'next/link';
 import AdSenseBanner from '@/components/AdSenseBanner';
 import FAQ from '@/components/FAQ';
+import { 
+  LuBookOpen, 
+  LuGraduationCap, 
+  LuRocket, 
+  LuClipboardList, 
+  LuSettings, 
+  LuZap, 
+  LuRefreshCw, 
+  LuStar, 
+  LuCheck 
+} from 'react-icons/lu';
+import { FaWhatsapp } from 'react-icons/fa';
 
 export const metadata = {
   title: 'How Flashevo Works — Step-by-Step Guide',
@@ -9,9 +21,9 @@ export const metadata = {
   alternates: { canonical: '/how-it-works' },
 };
 
-const tips = [
+const tipsData = [
   {
-    icon: '📱',
+    icon: <FaWhatsapp className="w-8 h-8" />,
     title: 'WhatsApp Chat Tips',
     tips: [
       'Open your study group and copy the text from recent discussions',
@@ -21,7 +33,7 @@ const tips = [
     ],
   },
   {
-    icon: '📖',
+    icon: <LuBookOpen className="w-8 h-8" />,
     title: 'Textbook Notes Tips',
     tips: [
       'Use one chapter or section at a time (500–1000 words ideal)',
@@ -31,7 +43,7 @@ const tips = [
     ],
   },
   {
-    icon: '🎓',
+    icon: <LuGraduationCap className="w-8 h-8" />,
     title: 'Exam Prep Tips',
     tips: [
       'Use Hard difficulty for challenging yourself before exams',
@@ -85,8 +97,8 @@ export default function HowItWorksPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Page Header */}
         <div className="text-center mb-14">
-          <span className="inline-block px-4 py-1.5 bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 rounded-full text-sm font-semibold mb-4">
-            🚀 Complete Guide
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 rounded-full text-sm font-semibold mb-4">
+            <LuRocket className="w-4 h-4" /> Complete Guide
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 dark:text-white mb-4">
             How Flashevo Works
@@ -103,7 +115,7 @@ export default function HowItWorksPage() {
             {[
               {
                 step: 1,
-                icon: '📋',
+                icon: <LuClipboardList className="w-5 h-5" />,
                 title: 'Step 1: Find Your Study Material',
                 color: 'bg-blue-500',
                 content: `Start by finding the text you want to convert into flashcards. This could be:
@@ -119,7 +131,7 @@ The key is to use educational content with facts, definitions, concepts, or expl
               },
               {
                 step: 2,
-                icon: '📋',
+                icon: <LuClipboardList className="w-5 h-5" />,
                 title: 'Step 2: Paste in the Generator',
                 color: 'bg-indigo-500',
                 content: `Go to the Flashevo Generator page and paste your text in the large text area. The minimum is 50 characters, but we recommend 200–1000 words for the best results.
@@ -128,7 +140,7 @@ You'll see a character counter at the bottom right of the text area so you know 
               },
               {
                 step: 3,
-                icon: '⚙️',
+                icon: <LuSettings className="w-5 h-5" />,
                 title: 'Step 3: Configure Your Settings',
                 color: 'bg-purple-500',
                 content: `Choose your preferences:
@@ -144,15 +156,15 @@ You'll see a character counter at the bottom right of the text area so you know 
               },
               {
                 step: 4,
-                icon: '⚡',
+                icon: <LuZap className="w-5 h-5" />,
                 title: 'Step 4: Generate and Study',
                 color: 'bg-green-500',
                 content: `Click "Generate Flashcards" and watch the magic happen! Our AI sends your text to our Neural Engine, which analyzes the content and creates structured Q&A pairs.
 
 **While studying:**
 - Click any card to flip it and reveal the answer
-- Use the ⭐ Save button to mark cards you want to review again
-- Use the 🔄 Redo button to regenerate a specific card if you don't like it
+- Use the Save button to mark cards you want to review again
+- Use the Redo button to regenerate a specific card if you don't like it
 
 **After studying:**
 - Download as PDF for offline study
@@ -166,7 +178,10 @@ You'll see a character counter at the bottom right of the text area so you know 
                   {step.step}
                 </div>
                 <div className="flex-1 bg-gray-50 dark:bg-slate-800 rounded-2xl p-6 border border-gray-100 dark:border-slate-700">
-                  <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-3">{step.title}</h3>
+                  <div className="flex items-center gap-2 mb-3">
+                    <span className="text-blue-500">{step.icon}</span>
+                    <h3 className="text-lg font-bold text-gray-900 dark:text-white">{step.title}</h3>
+                  </div>
                   <div className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed whitespace-pre-line">
                     {step.content}
                   </div>
@@ -182,14 +197,14 @@ You'll see a character counter at the bottom right of the text area so you know 
             Tips for Best Results
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {tips.map((tip, i) => (
+            {tipsData.map((tip, i) => (
               <div key={i} className="bg-white dark:bg-slate-800 rounded-2xl border border-gray-200 dark:border-slate-700 p-5 shadow-sm">
-                <div className="text-3xl mb-3">{tip.icon}</div>
+                <div className="text-blue-500 mb-3">{tip.icon}</div>
                 <h3 className="font-bold text-gray-900 dark:text-white mb-3">{tip.title}</h3>
                 <ul className="space-y-2">
                   {tip.tips.map((t, j) => (
                     <li key={j} className="text-xs text-gray-600 dark:text-gray-400 flex items-start gap-2">
-                      <span className="text-green-500 mt-0.5 flex-shrink-0">✓</span>
+                      <LuCheck className="text-green-500 mt-0.5 flex-shrink-0 w-3 h-3" />
                       {t}
                     </li>
                   ))}
@@ -219,7 +234,7 @@ You'll see a character counter at the bottom right of the text area so you know 
             href="/generator"
             className="inline-flex items-center gap-2 px-10 py-4 bg-white text-blue-700 font-bold text-lg rounded-2xl shadow-xl hover:bg-gray-50 transition-colors"
           >
-            ⚡ Start Generating Now
+            <LuZap className="w-5 h-5" /> Start Generating Now
           </Link>
         </div>
       </div>
