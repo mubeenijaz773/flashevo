@@ -67,6 +67,9 @@ export const metadata = {
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || 'your-google-verification-code',
   },
+  other: {
+    "google-adsense-account": "ca-pub-5139086903878164"
+  }
 };
 
 export default function RootLayout({ children }) {
@@ -84,7 +87,7 @@ export default function RootLayout({ children }) {
         />
         <link rel="canonical" href="https://flashevo.com" />
         <link rel="icon" href="/favicon.ico" />
-        
+
         {/* Google AdSense */}
         <Script
           id="adsense-init"
